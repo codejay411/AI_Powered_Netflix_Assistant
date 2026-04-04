@@ -10,3 +10,6 @@ wheels/
 .venv
 
 netflixenv
+.env
+
+note.txt
