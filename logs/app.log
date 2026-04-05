@@ -1,1 +1,18 @@
 {"event": "planner_started", "timestamp": "2026-04-04T18:46:12.838398Z", "level": "info"}
+{"event": "LLM Call | Model: llama-3.1-8b-instant | Attempt: 1", "timestamp": "2026-04-04T19:03:10.388288Z", "level": "info"}
+{"event": "LLM Error: 'ChatGroq' object is not callable", "timestamp": "2026-04-04T19:03:10.388288Z", "level": "error"}
+{"event": "Retrying in 1 seconds...", "timestamp": "2026-04-04T19:03:10.388288Z", "level": "info"}
+{"event": "LLM Call | Model: llama-3.1-8b-instant | Attempt: 2", "timestamp": "2026-04-04T19:03:11.389447Z", "level": "info"}
+{"event": "LLM Error: 'ChatGroq' object is not callable", "timestamp": "2026-04-04T19:03:11.390009Z", "level": "error"}
+{"event": "Retrying in 2 seconds...", "timestamp": "2026-04-04T19:03:11.390009Z", "level": "info"}
+{"event": "LLM Call | Model: llama-3.1-8b-instant | Attempt: 3", "timestamp": "2026-04-04T19:03:13.391823Z", "level": "info"}
+{"event": "LLM Error: 'ChatGroq' object is not callable", "timestamp": "2026-04-04T19:03:13.391823Z", "level": "error"}
+{"event": "LLM Call | Model: llama-3.1-8b-instant | Attempt: 1", "timestamp": "2026-04-04T19:06:43.222057Z", "level": "info"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "LLM Response received successfully", "timestamp": "2026-04-04T19:06:43.861689Z", "level": "info"}
+{"query": "Top 5 most watched movies", "event": "planner_started", "timestamp": "2026-04-04T19:08:37.143290Z", "level": "info"}
+{"event": "LLM Call | Model: llama-3.1-8b-instant | Attempt: 1", "timestamp": "2026-04-04T19:08:37.143290Z", "level": "info"}
+HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+{"event": "LLM Response received successfully", "timestamp": "2026-04-04T19:08:37.648018Z", "level": "info"}
+{"plan": [{"step": 1, "agent": "sql", "task": "Retrieve movie watch count data from database"}, {"step": 2, "agent": "sql", "task": "Sort and filter data to get top 5 most watched movies"}, {"step": 3, "agent": "visualization", "task": "Generate bar chart to display top 5 most watched movies"}], "event": "raw_plan_generated", "timestamp": "2026-04-04T19:08:37.648018Z", "level": "info"}
+{"plan": [{"step": 1, "agent": "sql", "task": "Retrieve movie watch count data from database"}, {"step": 2, "agent": "sql", "task": "Sort and filter data to get top 5 most watched movies"}, {"step": 3, "agent": "visualization", "task": "Generate bar chart to display top 5 most watched movies"}], "event": "validated_plan", "timestamp": "2026-04-04T19:08:37.649023Z", "level": "info"}

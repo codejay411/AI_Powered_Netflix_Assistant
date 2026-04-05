@@ -3,7 +3,7 @@ import json
 import time
 
 from langchain_groq import ChatGroq
-from langchain.schema import HumanMessage, SystemMessage
+from langchain_core.messages import HumanMessage, SystemMessage
 
 from app.config import settings
 from app.utils.logger import get_logger
@@ -51,7 +51,7 @@ class LLMProvider:
             try:
                 logger.info(f"LLM Call | Model: {self.model_name} | Attempt: {attempt+1}")
 
-                response = self.client(messages)
+                response = self.client.invoke(messages)
 
                 output = response.content.strip()
 
